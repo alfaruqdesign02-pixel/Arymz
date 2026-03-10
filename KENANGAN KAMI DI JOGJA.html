@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeri Kenangan di Jogja</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        /* Wallpaper Latar Pantai */
+        body {
+            background: url('https://via.placeholder.com/1920x1080?text=Foto+Pantai+Jogja') no-repeat center center fixed;
+            background-size: cover;
+            padding: 20px;
+            position: relative;
+        }
+
+        /* Lapisan Efek Gelap agar Konten Jelas */
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            z-index: -1;
+        }
+
+        /* Judul Utama */
+        .main-title {
+            text-align: center;
+            color: white;
+            margin: 30px 0 40px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+            line-height: 1.5;
+        }
+        .main-title h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        .main-title p {
+            font-size: 1.2em;
+            font-style: italic;
+        }
+
+        /* Kontainer Galeri */
+        .gallery-wrapper {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .gallery-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        /* Item Galeri */
+        .gallery-item {
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 10px;
+            padding: 15px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+            transition: transform 0.3s ease;
+        }
+        .gallery-item:hover {
+            transform: translateY(-5px);
+        }
+        .gallery-item img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 6px;
+            margin-bottom: 12px;
+            border: 2px solid #006699;
+        }
+        .gallery-caption {
+            text-align: center;
+            color: #222;
+            font-size: 1em;
+            font-weight: 500;
+        }
+
+        /* Footer */
+        .footer-note {
+            text-align: center;
+            color: white;
+            margin-top: 40px;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.8);
+            font-size: 1em;
+        }
+
+        /* Responsif untuk Layar Kecil */
+        @media (max-width: 768px) {
+            .main-title h1 {
+                font-size: 2em;
+            }
+            .gallery-container {
+                grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+                gap: 20px;
+            }
+        }
+        @media (max-width: 480px) {
+            body {
+                padding: 15px;
+            }
+            .main-title h1 {
+                font-size: 1.8em;
+            }
+            .gallery-item img {
+                height: 200px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Judul Galeri -->
+    <div class="main-title">
+        <h1>✨ KENANGAN DI JOGJA ✨</h1>
+        <p>Perjalanan Indah Bersama santri AlMANSHUROH REMBANG</p>
+    </div>
+
+    <!-- Kontainer Galeri -->
+    <div class="gallery-wrapper">
+        <div class="gallery-container">
+            <!-- Item Galeri 1 -->
+            <div class="gallery-item">
+                <img src="gambar1.png" alt="Pantai Sadranan">
+                <p class="gallery-caption">Pantai sadranan - pemandangan kenangan</p>
+            </div>
+            <!-- Item Galeri 2 -->
+            <div class="gallery-item">
+                <img src="gambar2.png" alt="Pantai yang indah di JOGJA">
+                <p class="gallery-caption">yogyakarta - rihlah santri</p>
+            </div>
+            <!-- Item Galeri 3 -->
+            <div class="gallery-item">
+                <img src="gambar3.png" alt="Pantai sadranan">
+                <p class="gallery-caption">pantai sadranan - santri rembang</p>
+            </div>
+            <!-- Item Galeri 4 -->
+            <div class="gallery-item">
+                <img src="gambar4.png" alt="Yogyakarta">
+                <p class="gallery-caption">sadranan beach - Bersantai</p>
+            </div>
+            <!-- Item Galeri 5 -->
+            <div class="gallery-item">
+                <img src="gambar5.png"alt="sadranan">
+                <p class="gallery-caption">Pantai - Batu Karang yang Unik</p>
+            </div>
+            <!-- Item Galeri 6 -->
+            <div class="gallery-item">
+                <img src="gambar6.png" alt="pantai sadranan">
+                <p class="gallery-caption">JOGJA - Keindahan Alam</p>
+            </div>
+            <!-- Item Galeri 7 -->
+            <div class="gallery-item">
+                <img src="gambar7.png" alat="jogja">
+                <p class="gallery-caption">Pantai Sadranan - Tempat Rekreasi</p>
+            </div>
+            <!-- Item Galeri 8 -->
+            <div class="gallery-item">
+                <img src="gambar8.png" alt="Kota yang indah">
+                <p class="gallery-caption">KENANGAN BERSAMA AMMAR - SANTRI CORE</p>
+            </div>
+            <!-- Item Galeri 9 -->
+            <div class="gallery-item">
+                <img src="gambar9.png" alt="Pantai pelangi sadranan">
+                <p class="gallery-caption">Pantai Sadranan - Gelombang yang Cocok untuk Berselancar</p>
+            </div>
+            <!-- Item Galeri 10 -->
+            <div class="gallery-item">
+                <img src="gambar10.png" alt="YOGYAKARTA">
+                <p class="gallery-caption">RIHLAH SANTRI - PANTAI KENANGAN</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Catatan Bawah -->
+    <div class="footer-note">
+        <p>Dibuat dengan Cinta - untuk mengenang kembali kenangan di jogja bersama para santri Almanshuroh Rembang 📸</p>
+    </div>
+
+</body>
+</html>
